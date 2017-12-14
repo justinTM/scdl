@@ -45,6 +45,9 @@ scdl -l https://soundcloud.com/jumpstreetpsy/low-extender
 # Download one playlist
 scdl -l https://soundcloud.com/pandadub/sets/the-lost-ship
 
+# Download only new tracks from a playlist
+scdl -l https://soundcloud.com/pandadub/sets/the-lost-ship --download-archive archive.txt
+
 # Download your likes (with authentification token)
 scdl me -f
 ```
@@ -76,6 +79,7 @@ scdl me -f
     --debug                 Set log level to DEBUG
     --hide-progress         Hide the wget progress bar
     --no-playlist-folder    Download tracks from playlist into download folder instead of a new subfolder
+    --download-archive [file]   Keep track of track IDs in an archive file and skip already-downloaded files
 ```
 
 
@@ -86,6 +90,7 @@ scdl me -f
 * Download all songs from one playlist
 * Download all songs from all playlists from a user
 * Download all songs from a user's favorites
+* Downloads only new tracks from a list (playlist, favorites, etc.)
 * Set the tags with mutagen (Title / Artist / Album / Artwork)
 * Create playlist files when downloading a playlist
 
